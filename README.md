@@ -42,24 +42,6 @@ An offline desktop notebook with rich text and freeform design pages, custom cov
 
 `Electron` · `React` · `TypeScript` · `Tiptap` · `Konva`
 
-#### [💸 Harcama Takip](https://github.com/caramelmach/harcama-takip)
-
-A personal expense tracker. Add expenses by category and see your monthly total and a category breakdown. Data is stored on the device.
-
-`React Native` · `Expo` · `TypeScript` · `AsyncStorage`
-
-#### [🔥 Alışkanlık Takip](https://github.com/caramelmach/aliskanlik-takip)
-
-A daily habit tracker with streaks, a 7-day view and a daily progress bar.
-
-`React Native` · `Expo` · `TypeScript` · `AsyncStorage`
-
-#### [🌤️ Hava Durumu](https://github.com/caramelmach/hava-durumu)
-
-A weather app that needs no API key. It has city search, current conditions and a 7-day forecast with temperature range bars.
-
-`React` · `TypeScript` · `Vite` · `Open-Meteo API`
-
 ---
 
 ### Languages & Tools
