@@ -30,6 +30,18 @@ Turning everyday problems into small, useful apps.
 
 ### Selected Projects
 
+#### [🏠 ALM Gayrimenkul](https://github.com/caramelmach/alm-gayrimenkul) · [almgayrimenkul.com.tr](https://almgayrimenkul.com.tr)
+
+Client website for a real estate office in Derince, Kocaeli. An animated wireframe city drawn on canvas, a pinned horizontal services strip, and working calculators for mortgage payments, title deed fees and land-for-flats deals. Live on Cloudflare Pages with a custom domain.
+
+`HTML` · `CSS` · `JavaScript` · `Canvas` · `Cloudflare Pages`
+
+#### [💈 Orçun Aktaş Hair Stüdyo](https://github.com/caramelmach/orcun-aktas-hair-studyo)
+
+Client website for a barbershop in Körfez, Kocaeli. The arched LED-mirror design comes from the shop's own interior, with autoplaying work videos and a Google reviews section with an animated rating and star breakdown.
+
+`HTML` · `CSS` · `JavaScript` · `IntersectionObserver`
+
 #### [🗺️ WorldPin](https://github.com/caramelmach/WorldPin)
 
 A personal world map for Android and iOS. Pin the places you've been or want to go, sort them into categories, attach photos and browse them in a full-screen gallery with pinch-to-zoom.
