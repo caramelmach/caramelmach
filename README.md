@@ -36,7 +36,7 @@ Client website for a real estate office in Derince, Kocaeli. An animated wirefra
 
 `HTML` · `CSS` · `JavaScript` · `Canvas` · `Cloudflare Pages`
 
-#### [💈 Orçun Aktaş Hair Stüdyo](https://github.com/caramelmach/orcun-aktas-hair-studyo)
+#### [💈 Orçun Aktaş Hair Stüdyo](https://github.com/caramelmach/orcun-aktas-hair-studyo) · [orcunaktashair.com.tr](https://orcunaktashair.com.tr)
 
 Client website for a barbershop in Körfez, Kocaeli. The arched LED-mirror design comes from the shop's own interior, with autoplaying work videos and a Google reviews section with an animated rating and star breakdown.
 
